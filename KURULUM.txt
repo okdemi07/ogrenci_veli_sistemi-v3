@@ -1,0 +1,20 @@
+ÖĞRENCİ & VELİ REHBERİ — HTTPS WEB SUNUCUSU YAYIN PAKETİ
+=========================================================
+
+PAKET İÇERİĞİ:
+- index.html             : Ana uygulama dosyası (ogrenci_veli_sistemi (11).html dosyasından hazırlandı)
+- manifest.webmanifest   : PWA / Ana ekrana ekleme ayarları
+- service-worker.js      : Çevrimdışı önbellek ve hızlı açılış desteği
+- icon.svg               : Uygulama simgesi
+- .htaccess              : Apache sunucular için otomatik HTTPS yönlendirme ve güvenlik başlıkları
+- _headers               : Netlify / Cloudflare Pages için güvenlik başlıkları
+
+YAYIMLAMA:
+1. ZIP içindeki tüm dosyaları web sunucunuzun kök klasörüne (ör. public_html veya www) yükleyin.
+   - Netlify / Cloudflare Pages kullanıyorsanız klasörü sürükleyip bırakmanız yeterlidir.
+   - GitHub Pages kullanıyorsanız dosyaları reponuzun kök dizinine yükleyin.
+2. Sitenizi HTTPS adresiyle açın (ör. https://alanadiniz.com).
+3. Mobilde "Ana Ekrana Ekle" seçeneğiyle uygulama gibi kullanabilirsiniz.
+
+NOT:
+Tüm öğrenci, öğretmen ve servis verileri yalnızca kullanıcının kendi tarayıcısında (localStorage) saklanır. Düzenli olarak "Dışa Aktar / Yedek" menüsünden JSON yedeği almanız önerilir.
